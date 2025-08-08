@@ -1,5 +1,5 @@
 {
-  "name": "@botanicastudios/crossref-mcp",
+  "name": "@iflow-mcp/crossref-mcp",
   "version": "0.0.5",
   "description": "MCP server for Crossref API",
   "main": "mcp-server.js",
